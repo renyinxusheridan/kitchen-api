@@ -99,7 +99,7 @@ input:focus,select:focus{border-color:var(--green);outline:3px solid #27684e20}
 .view-switch .button[aria-pressed="true"]{background:var(--green);color:#fff}
 .view-switch .button[aria-pressed="true"]:hover{background:#20573f}
 .view-switch .button:focus-visible{outline:3px solid var(--green);outline-offset:3px}
-@media(max-width:699px){.app-header{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 8px;padding-top:calc(48px + env(safe-area-inset-top))}.view-switch{grid-column:1/-1}.header-actions{margin:0}.app-brand{gap:6px}.brand-icon{width:26px;height:26px}}
+@media(max-width:699px){.app-header{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 8px;padding-top:calc(60px + env(safe-area-inset-top))}.view-switch{grid-column:1/-1}.header-actions{margin:0}.app-brand{gap:6px}.brand-icon{width:26px;height:26px}}
 @media(max-width:359px){.app-brand .brand-icon{display:none}.header-actions .button{padding:8px}}
 @media(min-width:700px){.app-header{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}.app-brand{grid-column:1;grid-row:1}.view-switch{grid-column:2;grid-row:1;width:252px}.header-actions{grid-column:3;grid-row:1;justify-self:end}}
 
